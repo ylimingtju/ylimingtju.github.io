@@ -14,8 +14,8 @@
       "_createLucideIcon-CLApvFWr.js"
     ]
   },
-  "_content-DgbKUMGt.js": {
-    "file": "_next/static/chunks/content-DgbKUMGt.js",
+  "_content-nFt8N28v.js": {
+    "file": "_next/static/chunks/content-nFt8N28v.js",
     "name": "content"
   },
   "_core-loss-motion-uKuBfIsF.js": {
@@ -53,8 +53,8 @@
     "file": "_next/static/chunks/rolldown-runtime-C60lm6uB.js",
     "name": "rolldown-runtime"
   },
-  "_study-exhibits-BEQRfbmc.js": {
-    "file": "_next/static/chunks/study-exhibits-BEQRfbmc.js",
+  "_study-exhibits-CsEDBmKf.js": {
+    "file": "_next/static/chunks/study-exhibits-CsEDBmKf.js",
     "name": "study-exhibits"
   },
   "_study-models-BB4TwrTN.js": {
@@ -71,7 +71,7 @@
     ]
   },
   "app/assignment-method-scene.tsx": {
-    "file": "_next/static/chunks/assignment-method-scene-q3J0zKW4.js",
+    "file": "_next/static/chunks/assignment-method-scene-KL8Cr59M.js",
     "name": "assignment-method-scene",
     "src": "app/assignment-method-scene.tsx",
     "isDynamicEntry": true,
@@ -82,11 +82,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/assignment-method-scene.DfyKFabj.css"
+      "_next/static/css/assignment-method-scene.BkuYU0_K.css"
     ]
   },
   "app/core-bee-method.tsx": {
-    "file": "_next/static/chunks/core-bee-method-CM_9IgNV.js",
+    "file": "_next/static/chunks/core-bee-method-Ct1n18Lc.js",
     "name": "core-bee-method",
     "src": "app/core-bee-method.tsx",
     "isDynamicEntry": true,
@@ -99,11 +99,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/core-bee-method.B_jZ6po4.css"
+      "_next/static/css/core-bee-method.CFLXN2wp.css"
     ]
   },
   "app/llm-reproduction.tsx": {
-    "file": "_next/static/chunks/llm-reproduction-Cvd-n4Ae.js",
+    "file": "_next/static/chunks/llm-reproduction-cI8q5b9v.js",
     "name": "llm-reproduction",
     "src": "app/llm-reproduction.tsx",
     "isDynamicEntry": true,
@@ -114,11 +114,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/llm-reproduction.C-HSrYQv.css"
+      "_next/static/css/llm-reproduction.CZHkHRW7.css"
     ]
   },
   "app/method-visual.tsx": {
-    "file": "_next/static/chunks/method-visual-CTdB1DFW.js",
+    "file": "_next/static/chunks/method-visual-B354Ckru.js",
     "name": "method-visual",
     "src": "app/method-visual.tsx",
     "isDynamicEntry": true,
@@ -129,11 +129,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/method-visual.CH80orin.css"
+      "_next/static/css/method-visual.Dz74L6RE.css"
     ]
   },
   "app/mrp-network.tsx": {
-    "file": "_next/static/chunks/mrp-network-Cd71TEc-.js",
+    "file": "_next/static/chunks/mrp-network-BdLgoTeF.js",
     "name": "mrp-network",
     "src": "app/mrp-network.tsx",
     "isDynamicEntry": true,
@@ -144,35 +144,35 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/mrp-network.BqQD_fpT.css"
+      "_next/static/css/mrp-network.C_0OB7Xs.css"
     ]
   },
   "app/research-schedule.tsx": {
-    "file": "_next/static/chunks/research-schedule-U8PVmppj.js",
+    "file": "_next/static/chunks/research-schedule-gOiARFXI.js",
     "name": "research-schedule",
     "src": "app/research-schedule.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_content-DgbKUMGt.js",
+      "_content-nFt8N28v.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/site-shell.tsx": {
-    "file": "_next/static/chunks/site-shell-CjnQxPWh.js",
+    "file": "_next/static/chunks/site-shell-DKs6ENWO.js",
     "name": "site-shell",
     "src": "app/site-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "virtual:vinext-app-browser-entry",
-      "_content-DgbKUMGt.js",
+      "_content-nFt8N28v.js",
       "_createLucideIcon-CLApvFWr.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/study-lab.tsx": {
-    "file": "_next/static/chunks/study-lab-Cf8t39kI.js",
+    "file": "_next/static/chunks/study-lab-B6eqJZKK.js",
     "name": "study-lab",
     "src": "app/study-lab.tsx",
     "isDynamicEntry": true,
@@ -185,39 +185,39 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/study-lab.BdzhcRiA.css"
+      "_next/static/css/study-lab.BYN0XowS.css"
     ]
   },
   "app/study-results.tsx": {
-    "file": "_next/static/chunks/study-results-CacSXuup.js",
+    "file": "_next/static/chunks/study-results-BTHdfdkH.js",
     "name": "study-results",
     "src": "app/study-results.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_study-exhibits-BEQRfbmc.js",
+      "_study-exhibits-CsEDBmKf.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/tri-chain-network.tsx": {
-    "file": "_next/static/chunks/tri-chain-network-BvCCjWB8.js",
+    "file": "_next/static/chunks/tri-chain-network-DNM6nhwn.js",
     "name": "tri-chain-network",
     "src": "app/tri-chain-network.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_study-exhibits-BEQRfbmc.js",
+      "_study-exhibits-CsEDBmKf.js",
       "_use-story-playback-CgzwLcRg.js",
       "_createLucideIcon-CLApvFWr.js",
       "_arrow-up-right-BaaZSV8Y.js",
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/tri-chain-network.CIBltmtw.css"
+      "_next/static/css/tri-chain-network.C5zlgBex.css"
     ]
   },
   "app/tri-chain-value.tsx": {
-    "file": "_next/static/chunks/tri-chain-value-DedB9sJl.js",
+    "file": "_next/static/chunks/tri-chain-value-BxfJlVqI.js",
     "name": "tri-chain-value",
     "src": "app/tri-chain-value.tsx",
     "isDynamicEntry": true,
@@ -228,11 +228,11 @@
       "_framework-D_rUT4EX.js"
     ],
     "css": [
-      "_next/static/css/tri-chain-value.CcvcWzcz.css"
+      "_next/static/css/tri-chain-value.CT-MIZw-.css"
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-OCmO1cCQ.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-CqRgsNuY.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -241,7 +241,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-B7QAEMKz.js",
+    "file": "_next/static/chunks/layout-segment-context-DNGWQrVZ.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -263,7 +263,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-t95frqB4.js",
+    "file": "_next/static/chunks/index-C_pB6ZGT.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
