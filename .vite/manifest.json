@@ -14,8 +14,8 @@
       "_createLucideIcon-CLApvFWr.js"
     ]
   },
-  "_content-nFt8N28v.js": {
-    "file": "_next/static/chunks/content-nFt8N28v.js",
+  "_content-4GQMX2af.js": {
+    "file": "_next/static/chunks/content-4GQMX2af.js",
     "name": "content"
   },
   "_core-loss-motion-uKuBfIsF.js": {
@@ -148,25 +148,25 @@
     ]
   },
   "app/research-schedule.tsx": {
-    "file": "_next/static/chunks/research-schedule-gOiARFXI.js",
+    "file": "_next/static/chunks/research-schedule-CRYO_9y_.js",
     "name": "research-schedule",
     "src": "app/research-schedule.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
-      "_content-nFt8N28v.js",
+      "_content-4GQMX2af.js",
       "_framework-D_rUT4EX.js"
     ]
   },
   "app/site-shell.tsx": {
-    "file": "_next/static/chunks/site-shell-DKs6ENWO.js",
+    "file": "_next/static/chunks/site-shell-B2fGYpxR.js",
     "name": "site-shell",
     "src": "app/site-shell.tsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-C60lm6uB.js",
       "virtual:vinext-app-browser-entry",
-      "_content-nFt8N28v.js",
+      "_content-4GQMX2af.js",
       "_createLucideIcon-CLApvFWr.js",
       "_framework-D_rUT4EX.js"
     ]
@@ -232,7 +232,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js": {
-    "file": "_next/static/chunks/app-route-prefetch-policy-CqRgsNuY.js",
+    "file": "_next/static/chunks/app-route-prefetch-policy-CQycbV4Y.js",
     "name": "app-route-prefetch-policy",
     "src": "node_modules/vinext/dist/shims/internal/app-route-prefetch-policy.js",
     "isDynamicEntry": true,
@@ -241,7 +241,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-DNGWQrVZ.js",
+    "file": "_next/static/chunks/layout-segment-context-CQRDrCit.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -263,7 +263,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-C_pB6ZGT.js",
+    "file": "_next/static/chunks/index-KxkudKuT.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
